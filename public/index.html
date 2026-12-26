@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ترب خانه</title>
+<link rel="icon" type="image/svg+xml" href="/logo.svg">
+<meta name="robots" content="noindex, nofollow">
+<style>
+@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(/Vazirmatn.woff2) format("woff2")}
+:root{--bg:#f5f5f6;--card:#fff;--ink:#212126;--mute:#6b6b76;--line:#e4e4e8;--red:#d73948;--red-soft:#fdeff1;--green:#0b7a4b;--green-soft:#e7f5ee;--amber:#8a5300;--amber-soft:#fff4df}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.8 Vazirmatn,Tahoma,sans-serif}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}
+.wrap{max-width:900px;margin:auto;padding:0 16px}
+header .wrap{display:flex;gap:20px;align-items:center;padding-block:14px}
+.brand:hover{text-decoration:none}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:21px;color:var(--red);white-space:nowrap}
+form{flex:1;display:flex;background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+form:focus-within{border-color:var(--red)}
+input[type=search]{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:16px;padding:10px 14px;outline:0;color:inherit}
+button{font:inherit;cursor:pointer}
+.deal{display:flex;flex:none;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.deal label{cursor:pointer}
+.deal input{position:absolute;opacity:0}
+.deal span{display:block;padding:9px 16px;font-weight:600;color:var(--mute)}
+.deal input:checked+span{background:var(--ink);color:#fff}
+.deal input:focus-visible+span{outline:2px solid var(--red);outline-offset:-3px}
+.sources{border:0;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+.sources legend{float:right;padding:0;color:var(--mute);font-size:13px}
+.sources input{accent-color:var(--red);width:16px;height:16px;vertical-align:-3px}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 16px;margin:0 0 12px}
+.bar p{margin:0}
+.divar{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:5px 14px}
+.tools{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 10px}
+form button{border:0;background:var(--red);color:#fff;font-weight:700;padding:0 22px}
+main.wrap{padding-block:22px 60px}
+.intro{padding-block:44px;text-align:center}
+.intro h1{font-size:30px;line-height:1.5;margin:0 0 6px}
+.intro p{color:var(--mute);margin:0 0 22px}
+.examples{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.examples button{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 16px;color:inherit}
+.examples button:hover{border-color:var(--red)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{background:var(--red-soft);color:#a01f2d;border-radius:7px;padding:2px 11px;font-weight:600}
+.chip.unclear{background:var(--amber-soft);color:var(--amber)}
+.rate{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.rate input{accent-color:var(--red);width:170px}
+.mute{color:var(--mute);font-size:13px}
+h2{font-size:16px;margin:24px 0 10px}
+.home{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;display:grid;grid-template-columns:200px 1fr auto;grid-template-rows:auto auto auto 1fr;gap:4px 20px}
+.photo{grid-column:1;grid-row:1/-1;height:170px;border-radius:9px;overflow:hidden;background:var(--bg);display:grid;place-items:center;color:var(--mute);font-size:13px}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.home h3{margin:0;font-size:16px;line-height:1.7;overflow-wrap:anywhere}
+.cost{text-align:left;white-space:nowrap}
+.cost b{display:block;font-size:20px;line-height:1.5}
+.why{grid-column:2/-1;margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.why li{border-radius:7px;padding:2px 10px;font-size:13px;background:var(--bg)}
+.why .good{background:var(--green-soft);color:var(--green)}
+.why .warn{background:var(--amber-soft);color:var(--amber)}
+details{grid-column:2/-1;margin-top:6px;font-size:14px}
+summary{cursor:pointer;color:var(--red);font-weight:600}
+.foot{grid-column:2/-1;grid-row:4;align-self:end;display:flex;justify-content:space-between;gap:12px;margin-top:8px}
+a{color:var(--red);font-weight:600;text-decoration:none}a:hover{text-decoration:underline}
+.loading{text-align:center;padding:50px 0;color:var(--mute)}
+.loading::before{content:"";display:block;width:30px;height:30px;margin:0 auto 12px;border:3px solid var(--line);border-top-color:var(--red);border-radius:50%;animation:s .8s linear infinite}
+@keyframes s{to{transform:rotate(1turn)}}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media(max-width:560px){header .wrap{flex-wrap:wrap;gap:8px 12px;justify-content:space-between}form{flex:1 0 100%;order:3}.deal span{padding:4px 14px}.home{grid-template-columns:1fr;grid-template-rows:none}.home>*{grid-column:1;grid-row:auto}.photo{height:200px;margin-bottom:6px}.cost{text-align:right}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/"><img src="/logo.svg" alt="" width="40" height="40">ترب خانه</a>
+<div class="deal" role="radiogroup" aria-label="نوع معامله"><label><input type="radio" name="deal" value="rent" checked><span>اجاره</span></label><label><input type="radio" name="deal" value="buy"><span>خرید</span></label></div>
+<form id="form" role="search"><input id="q" type="search" maxlength="200" aria-label="جست‌وجوی خانه" placeholder="مثلاً: ۷۰ متری منطقه ۵، رهن ۱ میلیارد، اجاره ۳۰"><button>جست‌وجو</button></form></div></header>
+<main class="wrap" id="out" aria-live="polite">
+<section class="intro"><img src="/logo.svg" alt="" width="110" height="110"><h1>بنویس چه خانه‌ای می‌خواهی</h1><p>همین لحظه آگهی‌های کیلید و دیوار را می‌خوانیم و با یک معیار مقایسه می‌کنیم.</p><div class="examples" id="examples"></div></section>
+</main>
+<script>
+const $ = (s) => document.querySelector(s), out = $("#out");
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const fa = (n, d = 0) => Number(n).toLocaleString("fa-IR", { maximumFractionDigits: d });
+const faText = (s) => esc(String(s).replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]));
+const money = (n) => n >= 1e9 ? `${fa(n / 1e9, 2)} میلیارد` : `${fa(n / 1e6, 1)} میلیون`;
+const price = (l) => l.price ? `${money(l.price)} · متری ${money(l.price / l.area)}` : l.rent ? `${l.deposit ? `${money(l.deposit)} رهن + ` : ""}${money(l.rent)} اجاره` : `${money(l.deposit)} رهن کامل`;
+// A photo that fails to load becomes the same plain label as a listing without one.
+out.addEventListener("error", (e) => { if (e.target.matches?.(".photo img")) e.target.replaceWith("بدون عکس"); }, true);
+const SOURCES = { kilid: "کیلید", divar: "دیوار" };
+let sources = Object.keys(SOURCES);
+let rate = 0.03, current = "", request = 0, sort = "value", last = null, clicked = false;
+const dealInputs = document.querySelectorAll('[name="deal"]'), deal = () => document.querySelector('[name="deal"]:checked').value;
+// A click on اجاره/خرید wins over the words in the box until the text is edited again.
+for (const i of dealInputs) i.onchange = () => {
+  clicked = true;
+  const box = $("#q"); box.value = box.value.replace(/^\s*(اجاره|رهن و اجاره|خرید|فروش)(?=\s)/, i.value === "buy" ? "خرید" : "اجاره");
+  if (current && box.value.trim()) run(box.value.trim());
+};
+$("#q").oninput = () => { clicked = false; };
+const ago = (iso) => {
+  const h = (Date.now() - Date.parse(iso)) / 36e5;
+  return h < 1 ? "کمتر از یک ساعت پیش" : h < 24 ? `${fa(Math.floor(h))} ساعت پیش` : h < 24 * 60 ? `${fa(Math.floor(h / 24))} روز پیش` : `${fa(Math.floor(h / 720))} ماه پیش`;
+};
+const DATE = new Intl.DateTimeFormat("fa-IR-u-ca-persian", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Tehran" });
+const day = (iso) => { const p = Object.fromEntries(DATE.formatToParts(new Date(iso)).map((x) => [x.type, x.value])); return `${p.day} ${p.month} ${p.year}`; };
+const newest = (h) => Math.max(...[h, ...h.others].map((x) => Date.parse(x.published) || 0));
+const SORTS = { value: ["به‌صرفه‌ترین", null], time: ["جدیدترین", (a, b) => newest(b) - newest(a)], cost: ["ارزان‌ترین", (a, b) => a.cost - b.cost] };
+const sorted = (list) => SORTS[sort][1] ? [...list].sort(SORTS[sort][1]) : list; // the server already sends best value first
+
+for (const t of ["اجاره خونه تهران منطقه ۱۰", "خرید آپارتمان نارمک ۸۰ متر به بالا", "۷۰ متری منطقه ۵ آسانسور، رهن ۱ میلیارد، اجاره ۳۰"]) {
+  const b = document.createElement("button"); b.type = "button"; b.textContent = t;
+  b.onclick = () => { clicked = false; $("#q").value = t; run(t); }; $("#examples").append(b);
+}
+$("#form").onsubmit = (e) => { e.preventDefault(); const q = $("#q").value.trim(); if (q) run(q); };
+
+async function run(q, quiet) {
+  const id = ++request; current = q;
+  if (!quiet) out.innerHTML = `<div class="loading">در حال خواندن آگهی‌ها…</div>`;
+  try {
+    const res = await fetch(`/api/search?q=${encodeURIComponent(q)}&rate=${rate}&sources=${sources}&deal=${deal()}${clicked ? "&force=1" : ""}`), data = await res.json();
+    if (id !== request) return;
+    if (res.status === 429) { out.innerHTML = `<div class="panel">جست‌وجوها زیاد شد. یک دقیقه‌ی دیگر دوباره امتحان کن.</div>`; return; }
+    if (!res.ok) throw new Error(data.error);
+    for (const i of dealInputs) i.checked = i.value === data.query.deal;
+    last = data; render(data);
+  } catch {
+    if (id === request) out.innerHTML = `<div class="panel">آگهی‌ها دریافت نشد. اینترنت را بررسی کن و دوباره جست‌وجو کن.</div>`;
+  }
+}
+
+function chips(q) {
+  const c = [q.deal === "buy" ? "خرید" : "اجاره", "آپارتمان", "تهران"];
+  if (q.region) c.push(`منطقه ${fa(q.region)}`);
+  if (q.hood) c.push(q.hood.name);
+  if (q.rooms !== null) c.push(`${fa(q.rooms)} خواب${q.roomsOrMore ? " به بالا" : ""}`);
+  if (q.minArea && q.maxArea) c.push(`${fa(q.minArea)} تا ${fa(q.maxArea)} متر`);
+  else if (q.minArea) c.push(`${fa(q.minArea)} متر به بالا`); else if (q.maxArea) c.push(`تا ${fa(q.maxArea)} متر`);
+  if (q.maxPrice !== null) c.push(`قیمت تا ${money(q.maxPrice)}`);
+  if (q.maxDeposit !== null) c.push(`رهن تا ${money(q.maxDeposit)}`);
+  if (q.maxRent !== null) c.push(q.maxRent ? `اجاره تا ${money(q.maxRent)}` : "رهن کامل");
+  for (const [k, t] of [["elevator", "آسانسور"], ["parking", "پارکینگ"], ["storage", "انباری"], ["newBuild", "نوساز"]]) if (q[k]) c.push(t);
+  return c.map((t) => `<span class="chip">${esc(t)}</span>`).join("") + q.unclear.map((t) => `<span class="chip unclear">نفهمیدم: ${faText(t)}</span>`).join("");
+}
+
+function reasons(h) {
+  const r = [];
+  if (h.fit === "convert") r.push(["good", "با تبدیل رهن و اجاره به بودجه‌ات می‌خورد؛ شرایط تبدیل را بپرس"]);
+  if (h.fit === "over") r.push(["", "کمی بالاتر از بودجه"]);
+  if (h.fair) {
+    const p = Math.round(Math.abs(h.fair.diff) * 100), base = `${fa(h.fair.count)} آگهی مشابه`;
+    r.push(p < 5 ? ["", `هم‌قیمت میانه‌ی ${base}`] : h.fair.diff < 0 ? ["good", `${fa(p)}٪ ارزان‌تر از میانه‌ی ${base}`] : ["", `${fa(p)}٪ گران‌تر از میانه‌ی ${base}`]);
+  } else r.push(["", "آگهی مشابه کافی برای مقایسه نبود"]);
+  if (h.stale) r.push(["warn", "آگهی قدیمی است؛ اول زنگ بزن ببین هنوز هست"]);
+  return [...r.map(([c, t]) => `<li class="${c}">${esc(t)}</li>`), ...h.warnings.map((t) => `<li class="warn">${faText(t)}</li>`)].join("");
+}
+
+const photo = (h) => `<a class="photo" href="${esc(h.url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${h.image ? `<img src="${esc(h.image)}" alt="" loading="lazy" decoding="async">` : "بدون عکس"}</a>`;
+const card = (h) => `<article class="home">${photo(h)}<div><h3>${esc(h.title || "آپارتمان")}</h3><div class="mute">${[esc(h.hood), `${fa(h.area)} متر`, h.rooms !== null ? `${fa(h.rooms)} خواب` : "", h.year ? `ساخت ${faText(h.year)}` : ""].filter(Boolean).join(" · ")}</div><div>${h.price ? `متری ${money(h.price / h.area)}` : price(h)}</div>${h.published ? `<div class="mute">تاریخ آگهی: <time datetime="${esc(h.published)}">${day(h.published)}</time> (${ago(h.published)})</div>` : ""}</div>
+<div class="cost"><span class="mute">${h.price ? "قیمت کل" : "معادل ماهانه"}</span><b>${money(h.cost)}</b><span class="mute">تومان</span></div>
+<ul class="why">${reasons(h)}</ul>
+${h.others.length ? `<details><summary>احتمالاً همین خانه در ${fa(h.others.length)} آگهی دیگر</summary>${h.others.map((o) => `<div>${price(o)} · ${SOURCES[o.source]} · ${o.agency ? `${esc(o.agency)} · ` : ""}${o.published ? `${day(o.published)} · ` : ""}<a href="${esc(o.url)}" target="_blank" rel="noopener">دیدن</a></div>`).join("")}</details>` : ""}
+<div class="foot"><span class="mute">${esc(h.agency)}</span><a href="${esc(h.url)}" target="_blank" rel="noopener">دیدن آگهی در ${SOURCES[h.source]}</a></div></article>`;
+
+function render(d) {
+  const all = sorted(d.cards), main = all.filter((c) => !c.nearby), near = all.filter((c) => c.nearby), s = d.stats;
+  const removed = s.negotiable + s.placeholder + s.other + s.shared;
+  out.innerHTML = `<section class="panel"><div class="chips"><span class="mute">فهمیدم:</span>${chips(d.query)}</div><fieldset class="sources"><legend>منابع:</legend>${Object.entries(SOURCES).filter(([id]) => d.available.includes(id)).map(([id, name]) => `<label><input type="checkbox" value="${id}"${sources.includes(id) ? " checked" : ""}> ${name}${d.failed.includes(id) ? " (فعلاً پاسخ نداد)" : sources.includes(id) ? ` (${fa(s[id])} آگهی)` : ""}</label>`).join("")}</fieldset>${d.query.deal === "buy" ? "" : `
+<div class="rate"><label for="rate">هر ۱۰۰ میلیون رهن، معادل ماهی <b id="rateText">${fa(rate * 100, 2)}</b> میلیون اجاره</label><input id="rate" type="range" min="2" max="4" step="0.25" value="${rate * 100}">${d.budget !== null ? `<span>بودجه‌ی تو: <b>ماهی ${money(d.budget)}</b></span>` : ""}</div>`}</section>
+<div class="bar"><p class="mute">${fa(s.read)} آگهی خوانده شد${removed ? `؛ ${fa(removed)} مورد حذف شد (توافقی، بدون عدد واقعی یا هم‌خانه)` : ""}${d.ms < 100 ? "؛ نتیجه‌ی خوانده‌شده در ۲ دقیقه‌ی اخیر" : ` · ${fa(d.ms / 1000, 1)} ثانیه`}</p><div class="tools"><a class="divar" href="${esc(d.divarUrl)}" target="_blank" rel="noopener noreferrer">همین جست‌وجو در دیوار</a><label>مرتب‌سازی: <select id="sort">${Object.entries(SORTS).map(([id, [name]]) => `<option value="${id}"${id === sort ? " selected" : ""}>${name}</option>`).join("")}</select></label></div></div>
+${main.map(card).join("") || `<div class="panel">${d.query.region ? "در این محدوده" : "برای این جست‌وجو"} آگهی مناسبی پیدا نشد. بودجه یا متراژ را کمی بازتر کن.</div>`}
+${near.length ? `<h2>کمی دورتر، منطقه‌ی ${d.expanded.map((n) => fa(n)).join("، ")}</h2>${near.slice(0, 15).map(card).join("")}` : ""}`;
+  for (const box of document.querySelectorAll(".sources input")) box.onchange = () => {
+    const next = [...document.querySelectorAll(".sources input:checked")].map((x) => x.value);
+    if (!next.length) { box.checked = true; return; } // at least one source stays on
+    sources = next; run(current);
+  };
+  $("#sort").onchange = (e) => { sort = e.target.value; render(last); $("#sort").focus(); };
+  const slider = $("#rate");
+  if (!slider) return;
+  slider.oninput = () => { $("#rateText").textContent = fa(slider.value, 2); };
+  slider.onchange = async () => { rate = slider.value / 100; await run(current, true); $("#rate")?.focus(); };
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,3086 @@
+[
+ {
+  "name": "زعفرانیه",
+  "parts": [
+   {
+    "slug": "region1-zaferaniyeh",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "محمودیه",
+  "parts": [
+   {
+    "slug": "region1-mahmudiyeh",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "باغ فردوس",
+  "parts": [
+   {
+    "slug": "region1-baghferdos",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "ولنجک",
+  "parts": [
+   {
+    "slug": "velenjak",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "الهیه",
+  "parts": [
+   {
+    "slug": "elahiyeh",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "تجریش",
+  "parts": [
+   {
+    "slug": "region1-tajrish",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "حصار بوعلی",
+  "parts": [
+   {
+    "slug": "region1-hesar_buali",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "فرمانیه",
+  "parts": [
+   {
+    "slug": "farmaniyeh",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "جماران",
+  "parts": [
+   {
+    "slug": "region1-jamaran",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "نیاوران",
+  "parts": [
+   {
+    "slug": "niyavaran",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "اراج",
+  "parts": [
+   {
+    "slug": "region1-araj",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "آجودانیه",
+  "parts": [
+   {
+    "slug": "ajoudanieh",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "دزاشیب",
+  "parts": [
+   {
+    "slug": "region1-dezashib",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "امامزاده قاسم",
+  "parts": [
+   {
+    "slug": "region1-imamzadeh_qasem",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "کاشانک",
+  "parts": [
+   {
+    "slug": "region1-kashanak",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "حکمت",
+  "parts": [
+   {
+    "slug": "region1-hekmat",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "قیطریه",
+  "parts": [
+   {
+    "slug": "region1-qeytariyeh",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "هزارسنگ",
+  "parts": [
+   {
+    "slug": "hzarsng",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "چیذر",
+  "parts": [
+   {
+    "slug": "region1-chizar",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "دربند",
+  "parts": [
+   {
+    "slug": "darband",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "اوین",
+  "parts": [
+   {
+    "slug": "region1-evin",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "شهرک گلها",
+  "parts": [
+   {
+    "slug": "shhrk_glha",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "شهرک نفت",
+  "parts": [
+   {
+    "slug": "shhrk_nft_mntkh_1",
+    "region": 1
+   },
+   {
+    "slug": "shhrk_nft_mntkh_5",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "ازگل",
+  "parts": [
+   {
+    "slug": "region1-ozgol",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "درکه",
+  "parts": [
+   {
+    "slug": "region1-darakeh",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "دارآباد",
+  "parts": [
+   {
+    "slug": "region1-darabad",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "سوهانک",
+  "parts": [
+   {
+    "slug": "region1-sohanak",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "شهرک محلاتی",
+  "parts": [
+   {
+    "slug": "shhrk_mhlaty",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "اقدسیه",
+  "parts": [
+   {
+    "slug": "aghdasieh",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "گلاب دره",
+  "parts": [
+   {
+    "slug": "region1-golabdarreh",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "کامرانیه",
+  "parts": [
+   {
+    "slug": "kamraniyeh",
+    "region": 1
+   }
+  ]
+ },
+ {
+  "name": "شهرک غرب",
+  "parts": [
+   {
+    "slug": "shahrak_qarb",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "ایوانک",
+  "parts": [
+   {
+    "slug": "region2-eyvanak",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "سعادت‌آباد",
+  "parts": [
+   {
+    "slug": "saadat_abad",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "سپهر",
+  "parts": [
+   {
+    "slug": "region2-sepehr",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "دریا",
+  "parts": [
+   {
+    "slug": "region2-daryanno",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "گیشا",
+  "parts": [
+   {
+    "slug": "gysha_koy_nsr",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "کوی نصر",
+  "parts": [
+   {
+    "slug": "gysha_koy_nsr",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "شهرک ژاندارمری",
+  "parts": [
+   {
+    "slug": "shhrk_zhandarmry",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "آسمان",
+  "parts": [
+   {
+    "slug": "region2-aseman",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "کوی فراز",
+  "parts": [
+   {
+    "slug": "kouye_faraz",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "مرزداران",
+  "parts": [
+   {
+    "slug": "marzdaran",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "پرواز",
+  "parts": [
+   {
+    "slug": "region2-parvaz",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "شهرآرا",
+  "parts": [
+   {
+    "slug": "region2-shahrara",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "تهران‌ویلا",
+  "parts": [
+   {
+    "slug": "thranoyla",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "دریان‌نو",
+  "parts": [
+   {
+    "slug": "dryanno",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "ستارخان",
+  "parts": [
+   {
+    "slug": "satarkhan",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "توحید",
+  "parts": [
+   {
+    "slug": "region2-tohid",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "صادقیه",
+  "parts": [
+   {
+    "slug": "sadeqiyeh",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "دانشگاه شریف",
+  "parts": [
+   {
+    "slug": "region2-daneshgah_e_sharif",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "طرشت",
+  "parts": [
+   {
+    "slug": "region2-tarasht",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "فرحزاد",
+  "parts": [
+   {
+    "slug": "region2-farahzad",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "پاتریس لومومبا",
+  "parts": [
+   {
+    "slug": "region2-patris_loumoumba",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "شادمهر",
+  "parts": [
+   {
+    "slug": "shadmhr",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "دروس",
+  "parts": [
+   {
+    "slug": "darus",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "آرارات",
+  "parts": [
+   {
+    "slug": "ararat",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "قبا",
+  "parts": [
+   {
+    "slug": "qoba",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "اختیاریه",
+  "parts": [
+   {
+    "slug": "region3-ekhtiyariyeh",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "ظفر",
+  "parts": [
+   {
+    "slug": "zafar",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "ده‌ونک",
+  "parts": [
+   {
+    "slug": "dhonk",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "درب دوم",
+  "parts": [
+   {
+    "slug": "region3-darbe_dovom",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "امانیه",
+  "parts": [
+   {
+    "slug": "region3-amaniyeh",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "قلهک",
+  "parts": [
+   {
+    "slug": "qolhak",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "جردن",
+  "parts": [
+   {
+    "slug": "jordan",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "میرداماد",
+  "parts": [
+   {
+    "slug": "mirdamad",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "ونک",
+  "parts": [
+   {
+    "slug": "vanak",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "جلفا",
+  "parts": [
+   {
+    "slug": "region3-jolfa",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "زرگنده",
+  "parts": [
+   {
+    "slug": "zrgndh",
+    "region": 3
+   }
+  ]
+ },
+ {
+  "name": "پاسداران",
+  "parts": [
+   {
+    "slug": "pasdaran",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "حسین‌آباد",
+  "parts": [
+   {
+    "slug": "hsynabad",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "سیدخندان",
+  "parts": [
+   {
+    "slug": "seyyed_khandan",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "شمس‌آباد",
+  "parts": [
+   {
+    "slug": "shmsabad",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "شیان",
+  "parts": [
+   {
+    "slug": "shyan",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "کاظم‌آباد",
+  "parts": [
+   {
+    "slug": "kathmabad",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "قنات‌کوثر",
+  "parts": [
+   {
+    "slug": "knatkothr",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "تهرانپارس غربی",
+  "parts": [
+   {
+    "slug": "region4-tehranpars_qarbi",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "لویزان",
+  "parts": [
+   {
+    "slug": "lavizan",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "حکیمیه",
+  "parts": [
+   {
+    "slug": "hakimiyeh",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "علم و صنعت",
+  "parts": [
+   {
+    "slug": "elmosanat",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "مجیدآباد",
+  "parts": [
+   {
+    "slug": "region4-majidabad",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "استخر",
+  "parts": [
+   {
+    "slug": "region4-estakhr",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "اوقاف",
+  "parts": [
+   {
+    "slug": "oqaf",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "تهرانپارس شرقی",
+  "parts": [
+   {
+    "slug": "region4-tehranpars_sharqi",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "جوادیه تهرانپارس",
+  "parts": [
+   {
+    "slug": "goadyh_thranpars",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "خاک سفید",
+  "parts": [
+   {
+    "slug": "region4-khak_sefid",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "شمیران‌نو",
+  "parts": [
+   {
+    "slug": "shemirano",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "اتحاد",
+  "parts": [
+   {
+    "slug": "athad",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "شهرک امید",
+  "parts": [
+   {
+    "slug": "shahrak_omid",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "شهرک فرهنگیان",
+  "parts": [
+   {
+    "slug": "region4-shahrak_farhangian",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "کوی نوبنیاد",
+  "parts": [
+   {
+    "slug": "region4-kouy_nobonyad",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "هروی",
+  "parts": [
+   {
+    "slug": "heravi",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "پونک",
+  "parts": [
+   {
+    "slug": "punak",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "اباذر",
+  "parts": [
+   {
+    "slug": "region5-abazar",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "مرادآباد",
+  "parts": [
+   {
+    "slug": "region5-moradabad",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "جنت‌آباد مرکزی",
+  "parts": [
+   {
+    "slug": "gntabad_mrkzy",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "جنت‌آباد جنوبی",
+  "parts": [
+   {
+    "slug": "gntabad_gnoby",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "شاهین",
+  "parts": [
+   {
+    "slug": "region14-shahin",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "کوی فردوس",
+  "parts": [
+   {
+    "slug": "koy_frdos",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "سازمان برنامه",
+  "parts": [
+   {
+    "slug": "region5-sazman_barnameh",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "شهرک کوهسار",
+  "parts": [
+   {
+    "slug": "shhrk_kohsar",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "باغ فیض",
+  "parts": [
+   {
+    "slug": "region5-baq_feyz",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "شهرک پرواز",
+  "parts": [
+   {
+    "slug": "region5-shahrak_parvaz",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "کوی مهران",
+  "parts": [
+   {
+    "slug": "koy_mhran",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "ارم",
+  "parts": [
+   {
+    "slug": "region5-eram",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "جنت‌آباد شمالی",
+  "parts": [
+   {
+    "slug": "gntabad_shmaly",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "المهدی",
+  "parts": [
+   {
+    "slug": "region5-almahdi",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "اکباتان",
+  "parts": [
+   {
+    "slug": "region5-ekbatan",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "شهران جنوبی",
+  "parts": [
+   {
+    "slug": "region5-shahran_jonubi",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "شهران شمالی",
+  "parts": [
+   {
+    "slug": "region5-shahran_shomali",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "سازمان آب",
+  "parts": [
+   {
+    "slug": "region5-sazman_ab",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "بهاران",
+  "parts": [
+   {
+    "slug": "region5-baharan",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "شهرک آپادانا",
+  "parts": [
+   {
+    "slug": "shhrk_apadana",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "کوی بیمه",
+  "parts": [
+   {
+    "slug": "koy_bymh",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "حصارک",
+  "parts": [
+   {
+    "slug": "region5-hesarak",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "اندیشه",
+  "parts": [
+   {
+    "slug": "andyshh_shhr_zyba",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "شهر زیبا",
+  "parts": [
+   {
+    "slug": "andyshh_shhr_zyba",
+    "region": 5
+   },
+   {
+    "slug": "shahreziba",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "توانیر",
+  "parts": [
+   {
+    "slug": "region6-tavanir",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "یوسف‌آباد",
+  "parts": [
+   {
+    "slug": "yosfabad",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "شیرازی",
+  "parts": [
+   {
+    "slug": "shyrazy",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "شهرک والفجر",
+  "parts": [
+   {
+    "slug": "shhrk_oalfgr_mntkh_6",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "گاندی",
+  "parts": [
+   {
+    "slug": "gandy",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "امیرآباد",
+  "parts": [
+   {
+    "slug": "region6-amirabad",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "جهاد",
+  "parts": [
+   {
+    "slug": "region6-jahad",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "آرژانتین",
+  "parts": [
+   {
+    "slug": "region6-arzhantin",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "فاطمی",
+  "parts": [
+   {
+    "slug": "region6-fatemi",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "سنایی",
+  "parts": [
+   {
+    "slug": "region6-sanaei",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "بلوار کشاورز",
+  "parts": [
+   {
+    "slug": "bloar_kshaorz",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "بهجت‌آباد",
+  "parts": [
+   {
+    "slug": "bhgtabad",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "نصرت",
+  "parts": [
+   {
+    "slug": "region6-nosrat",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "ایرانشهر",
+  "parts": [
+   {
+    "slug": "region6-iranshahr",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "میدان ولیعصر",
+  "parts": [
+   {
+    "slug": "region6-meydan_e_vali_asr",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "دانشگاه تهران",
+  "parts": [
+   {
+    "slug": "region6-daneshgah_tehran",
+    "region": 6
+   }
+  ]
+ },
+ {
+  "name": "نیلوفر",
+  "parts": [
+   {
+    "slug": "region5-niloofar",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "عباس‌آباد",
+  "parts": [
+   {
+    "slug": "aabasabad",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "سهروردی",
+  "parts": [
+   {
+    "slug": "region7-sohrevardi",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "بهار",
+  "parts": [
+   {
+    "slug": "region7-bahar",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "خاقانی",
+  "parts": [
+   {
+    "slug": "khakany",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "دبستان",
+  "parts": [
+   {
+    "slug": "dbstan",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "پلیس",
+  "parts": [
+   {
+    "slug": "plys",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "حشمتیه",
+  "parts": [
+   {
+    "slug": "hshmtyh",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "خواجه نصیر طوسی",
+  "parts": [
+   {
+    "slug": "khoagh_nsyr_tosy",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "ارامنه",
+  "parts": [
+   {
+    "slug": "region7-aramaneh",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "گرگان",
+  "parts": [
+   {
+    "slug": "region7-gorgan",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "خواجه نظام الملک",
+  "parts": [
+   {
+    "slug": "region7-khajeh_nezamolmolk",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "شارق شرقی",
+  "parts": [
+   {
+    "slug": "shark_shrky",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "نظام‌آباد",
+  "parts": [
+   {
+    "slug": "nthamabad",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "نارمک",
+  "parts": [
+   {
+    "slug": "region8-narmak",
+    "region": 8
+   }
+  ]
+ },
+ {
+  "name": "هفت حوض",
+  "parts": [
+   {
+    "slug": "haft_hoz",
+    "region": 8
+   }
+  ]
+ },
+ {
+  "name": "مدائن",
+  "parts": [
+   {
+    "slug": "madaen",
+    "region": 8
+   }
+  ]
+ },
+ {
+  "name": "دردشت",
+  "parts": [
+   {
+    "slug": "dardasht",
+    "region": 8
+   }
+  ]
+ },
+ {
+  "name": "فدک",
+  "parts": [
+   {
+    "slug": "fadak",
+    "region": 8
+   }
+  ]
+ },
+ {
+  "name": "نارمک جنوبی",
+  "parts": [
+   {
+    "slug": "narmk_gnoby",
+    "region": 8
+   }
+  ]
+ },
+ {
+  "name": "مجیدیه",
+  "parts": [
+   {
+    "slug": "region8-majidiyeh",
+    "region": 8
+   }
+  ]
+ },
+ {
+  "name": "کرمان",
+  "parts": [
+   {
+    "slug": "region8-kerman",
+    "region": 8
+   }
+  ]
+ },
+ {
+  "name": "زرکش",
+  "parts": [
+   {
+    "slug": "region8-zarkesh",
+    "region": 8
+   }
+  ]
+ },
+ {
+  "name": "سبلان",
+  "parts": [
+   {
+    "slug": "region8-sabalan",
+    "region": 8
+   }
+  ]
+ },
+ {
+  "name": "تسلیحات",
+  "parts": [
+   {
+    "slug": "region8-taslihat",
+    "region": 8
+   }
+  ]
+ },
+ {
+  "name": "وحیدیه",
+  "parts": [
+   {
+    "slug": "region8-vahidiyeh",
+    "region": 8
+   }
+  ]
+ },
+ {
+  "name": "لشکر",
+  "parts": [
+   {
+    "slug": "lshkr",
+    "region": 8
+   }
+  ]
+ },
+ {
+  "name": "فتح",
+  "parts": [
+   {
+    "slug": "region9-fath",
+    "region": 9
+   }
+  ]
+ },
+ {
+  "name": "دکتر هوشیار",
+  "parts": [
+   {
+    "slug": "region9-dr_hushyar",
+    "region": 9
+   }
+  ]
+ },
+ {
+  "name": "شهید دستغیب",
+  "parts": [
+   {
+    "slug": "shhyd_dstghyb",
+    "region": 9
+   }
+  ]
+ },
+ {
+  "name": "استاد معین",
+  "parts": [
+   {
+    "slug": "region9-ostad_moein",
+    "region": 9
+   }
+  ]
+ },
+ {
+  "name": "سرآسیاب مهرآباد",
+  "parts": [
+   {
+    "slug": "region9-sarasiyab_mehrabad",
+    "region": 9
+   }
+  ]
+ },
+ {
+  "name": "شمشیری",
+  "parts": [
+   {
+    "slug": "region9-shamshiri",
+    "region": 9
+   }
+  ]
+ },
+ {
+  "name": "مهرآباد جنوبی",
+  "parts": [
+   {
+    "slug": "region9-mehrabad_jonubi",
+    "region": 9
+   }
+  ]
+ },
+ {
+  "name": "فرودگاه مهرآباد",
+  "parts": [
+   {
+    "slug": "region9-forudgah_mehrabad",
+    "region": 9
+   }
+  ]
+ },
+ {
+  "name": "زنجان",
+  "parts": [
+   {
+    "slug": "zngan",
+    "region": 10
+   }
+  ]
+ },
+ {
+  "name": "سلسبیل",
+  "parts": [
+   {
+    "slug": "region10-salsabil",
+    "region": 10
+   }
+  ]
+ },
+ {
+  "name": "هاشمی",
+  "parts": [
+   {
+    "slug": "region10-hashemi",
+    "region": 10
+   }
+  ]
+ },
+ {
+  "name": "جیحون",
+  "parts": [
+   {
+    "slug": "region10-jayhoun",
+    "region": 10
+   }
+  ]
+ },
+ {
+  "name": "هفت چنار",
+  "parts": [
+   {
+    "slug": "region10-haftchenar",
+    "region": 10
+   }
+  ]
+ },
+ {
+  "name": "شبیری",
+  "parts": [
+   {
+    "slug": "shbyry",
+    "region": 10
+   }
+  ]
+ },
+ {
+  "name": "بریانک",
+  "parts": [
+   {
+    "slug": "region10-beryanak",
+    "region": 10
+   }
+  ]
+ },
+ {
+  "name": "سلیمانی",
+  "parts": [
+   {
+    "slug": "region18-solaymani",
+    "region": 10
+   }
+  ]
+ },
+ {
+  "name": "آذربایجان",
+  "parts": [
+   {
+    "slug": "athrbaygan",
+    "region": 10
+   }
+  ]
+ },
+ {
+  "name": "نواب",
+  "parts": [
+   {
+    "slug": "region10-navab",
+    "region": 10
+   }
+  ]
+ },
+ {
+  "name": "جمال‌زاده",
+  "parts": [
+   {
+    "slug": "gmalzadh",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "منیریه",
+  "parts": [
+   {
+    "slug": "region11-moniriyeh",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "میدان انقلاب",
+  "parts": [
+   {
+    "slug": "region6-maydan_enghelab",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "جمهوری",
+  "parts": [
+   {
+    "slug": "region11-jomhuri",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "شیخ هادی",
+  "parts": [
+   {
+    "slug": "region11-sheykh_hadi",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "امیریه",
+  "parts": [
+   {
+    "slug": "region11-amiriyeh",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "میدان حر",
+  "parts": [
+   {
+    "slug": "region11-meydan_e_horr",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "اسکندری",
+  "parts": [
+   {
+    "slug": "region11-eskandari",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "مخصوص",
+  "parts": [
+   {
+    "slug": "region11-makhsus",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "امیر بهادر",
+  "parts": [
+   {
+    "slug": "region11-amir_bahador",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "قلمستان",
+  "parts": [
+   {
+    "slug": "region11-qalamestan",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "سلامت",
+  "parts": [
+   {
+    "slug": "salamat",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "گمرک",
+  "parts": [
+   {
+    "slug": "region11-gomrok",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "حسن‌آباد",
+  "parts": [
+   {
+    "slug": "hsnabad",
+    "region": 11
+   }
+  ]
+ },
+ {
+  "name": "فردوسی",
+  "parts": [
+   {
+    "slug": "region12-ferdosi",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "ایران",
+  "parts": [
+   {
+    "slug": "region12-iran",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "دروازه شمیران",
+  "parts": [
+   {
+    "slug": "region12-darvazeh_shemiran",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "بهارستان",
+  "parts": [
+   {
+    "slug": "region12-baharestan",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "آبشار",
+  "parts": [
+   {
+    "slug": "region12-abshar",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "قیام",
+  "parts": [
+   {
+    "slug": "region12-qiyam",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "سنگلج",
+  "parts": [
+   {
+    "slug": "region12-sanglaj",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "بازار",
+  "parts": [
+   {
+    "slug": "region12-bazar",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "پامنار",
+  "parts": [
+   {
+    "slug": "region12-pamenar",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "کوثر",
+  "parts": [
+   {
+    "slug": "region12-kowsar",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "خانی‌آباد",
+  "parts": [
+   {
+    "slug": "khanyabad",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "امین حضور",
+  "parts": [
+   {
+    "slug": "amyn_hdor",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "مولوی",
+  "parts": [
+   {
+    "slug": "region12-molavi",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "سیروس",
+  "parts": [
+   {
+    "slug": "syros",
+    "region": 12
+   }
+  ]
+ },
+ {
+  "name": "نیرو هوایی",
+  "parts": [
+   {
+    "slug": "region13-nirou_havaei",
+    "region": 13
+   }
+  ]
+ },
+ {
+  "name": "دهقان",
+  "parts": [
+   {
+    "slug": "region13-dehqan",
+    "region": 13
+   }
+  ]
+ },
+ {
+  "name": "پیروزی",
+  "parts": [
+   {
+    "slug": "region13-piruzi",
+    "region": 13
+   }
+  ]
+ },
+ {
+  "name": "حافظیه",
+  "parts": [
+   {
+    "slug": "region13-hafeziyeh",
+    "region": 13
+   }
+  ]
+ },
+ {
+  "name": "تهران‌نو",
+  "parts": [
+   {
+    "slug": "thranno",
+    "region": 13
+   }
+  ]
+ },
+ {
+  "name": "آشتیانی",
+  "parts": [
+   {
+    "slug": "region13-ashtiyani",
+    "region": 13
+   }
+  ]
+ },
+ {
+  "name": "امامت",
+  "parts": [
+   {
+    "slug": "region13-emamat",
+    "region": 13
+   }
+  ]
+ },
+ {
+  "name": "قاسم‌آباد",
+  "parts": [
+   {
+    "slug": "kasmabad",
+    "region": 13
+   }
+  ]
+ },
+ {
+  "name": "زاهد گیلانی",
+  "parts": [
+   {
+    "slug": "region13-zahed_gilani",
+    "region": 13
+   }
+  ]
+ },
+ {
+  "name": "شهید اسدی",
+  "parts": [
+   {
+    "slug": "shhyd_asdy",
+    "region": 13
+   }
+  ]
+ },
+ {
+  "name": "صفا",
+  "parts": [
+   {
+    "slug": "region13-safa",
+    "region": 13
+   }
+  ]
+ },
+ {
+  "name": "سرخه حصار",
+  "parts": [
+   {
+    "slug": "region13-sorkhe_hesar",
+    "region": 13
+   }
+  ]
+ },
+ {
+  "name": "زینبیه",
+  "parts": [
+   {
+    "slug": "region13-zeynabiyeh",
+    "region": 13
+   }
+  ]
+ },
+ {
+  "name": "پرستار",
+  "parts": [
+   {
+    "slug": "region14-parastar",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "ائمه اطهار",
+  "parts": [
+   {
+    "slug": "region14-aeme_athar",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "نبی اکرم",
+  "parts": [
+   {
+    "slug": "nby_akrm_s",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "تاکسیرانی",
+  "parts": [
+   {
+    "slug": "region14-taxirani",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "آهنگ",
+  "parts": [
+   {
+    "slug": "region14-ahang",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "صد دستگاه",
+  "parts": [
+   {
+    "slug": "region14-sad_dastgah",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "شاهد",
+  "parts": [
+   {
+    "slug": "region14-shahed",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "صاحب الزمان",
+  "parts": [
+   {
+    "slug": "region18-sahebazzaman",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "سرآسیاب دولاب",
+  "parts": [
+   {
+    "slug": "region14-sarasiyab_dulab",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "عارف",
+  "parts": [
+   {
+    "slug": "region14-aref",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "شکوفه",
+  "parts": [
+   {
+    "slug": "region14-shokufeh",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "چهارصد دستگاه",
+  "parts": [
+   {
+    "slug": "region14-chahar_sad_dastgah",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "شیوا",
+  "parts": [
+   {
+    "slug": "region14-shiva",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "مینا",
+  "parts": [
+   {
+    "slug": "region14-mina",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "دلگشا",
+  "parts": [
+   {
+    "slug": "region14-delgosha",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "دولاب",
+  "parts": [
+   {
+    "slug": "region14-dulab",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "خاوران",
+  "parts": [
+   {
+    "slug": "region14-khavaran",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "شهرک امیرالمومنین",
+  "parts": [
+   {
+    "slug": "region14-shahrak_amir_almomenin",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "قصر فیروزه 1",
+  "parts": [
+   {
+    "slug": "ksr_fyrozh_1",
+    "region": 14
+   }
+  ]
+ },
+ {
+  "name": "ابوذر",
+  "parts": [
+   {
+    "slug": "abothr_mntkh_15",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "شهید بروجردی",
+  "parts": [
+   {
+    "slug": "shhyd_brogrdy",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "افسریه",
+  "parts": [
+   {
+    "slug": "region15-afsariyeh",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "شهرک کیانشهر",
+  "parts": [
+   {
+    "slug": "region15-shahrak_kianshahr",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "مشیریه",
+  "parts": [
+   {
+    "slug": "region15-moshiriyeh",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "مسعودیه",
+  "parts": [
+   {
+    "slug": "region15-masudiyeh",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "هاشم‌آباد",
+  "parts": [
+   {
+    "slug": "hashmabad",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "طیب",
+  "parts": [
+   {
+    "slug": "region15-tayeb",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "مینابی",
+  "parts": [
+   {
+    "slug": "region15-minabi",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "بیسیم",
+  "parts": [
+   {
+    "slug": "region15-bisim",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "کاروان",
+  "parts": [
+   {
+    "slug": "region15-karevan",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "اتابک",
+  "parts": [
+   {
+    "slug": "region15-atabak",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "شوش",
+  "parts": [
+   {
+    "slug": "region15-shush",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "مسگرآباد",
+  "parts": [
+   {
+    "slug": "region15-mesgarabad",
+    "region": 15
+   }
+  ]
+ },
+ {
+  "name": "نازی‌آباد",
+  "parts": [
+   {
+    "slug": "nazyabad",
+    "region": 16
+   }
+  ]
+ },
+ {
+  "name": "یاخچی‌آباد",
+  "parts": [
+   {
+    "slug": "yakhchyabad",
+    "region": 16
+   }
+  ]
+ },
+ {
+  "name": "شهرک تختی",
+  "parts": [
+   {
+    "slug": "region16-shahrak_takhti",
+    "region": 16
+   }
+  ]
+ },
+ {
+  "name": "خزانه",
+  "parts": [
+   {
+    "slug": "region16-khazane",
+    "region": 16
+   }
+  ]
+ },
+ {
+  "name": "جوادیه",
+  "parts": [
+   {
+    "slug": "region4-javadiyeh",
+    "region": 16
+   }
+  ]
+ },
+ {
+  "name": "علی‌آباد",
+  "parts": [
+   {
+    "slug": "aalyabad",
+    "region": 16
+   }
+  ]
+ },
+ {
+  "name": "باغ آذری",
+  "parts": [
+   {
+    "slug": "region16-baq_azari",
+    "region": 16
+   }
+  ]
+ },
+ {
+  "name": "باغ خزانه",
+  "parts": [
+   {
+    "slug": "region17-baq_khazaneh",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "بلورسازی",
+  "parts": [
+   {
+    "slug": "region17-bolurzasi",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "گلچین",
+  "parts": [
+   {
+    "slug": "region17-golchin",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "امام سجاد",
+  "parts": [
+   {
+    "slug": "amam_sgad_aa",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "جلیلی",
+  "parts": [
+   {
+    "slug": "region17-jalili",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "طوس",
+  "parts": [
+   {
+    "slug": "region10-tous",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "فلاح",
+  "parts": [
+   {
+    "slug": "flah",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "آذری",
+  "parts": [
+   {
+    "slug": "region17-azari",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "امامزاده حسن",
+  "parts": [
+   {
+    "slug": "amamzadh_hsn_aa",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "مقدم",
+  "parts": [
+   {
+    "slug": "region17-moqadam",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "شاندیز",
+  "parts": [
+   {
+    "slug": "shandyz",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "زهتابی",
+  "parts": [
+   {
+    "slug": "region17-zehtabi",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "زمزم",
+  "parts": [
+   {
+    "slug": "region17-zamzam",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "وصفنارد",
+  "parts": [
+   {
+    "slug": "region17-vasfnard",
+    "region": 17
+   }
+  ]
+ },
+ {
+  "name": "بهداشت",
+  "parts": [
+   {
+    "slug": "region18-behdasht",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "تولید دارو",
+  "parts": [
+   {
+    "slug": "region18-tolid_daru",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "شهرک فردوس",
+  "parts": [
+   {
+    "slug": "region18-shahrak_ferdos",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "کوی هفدهم شهریور",
+  "parts": [
+   {
+    "slug": "region18-kooy_hefdahom_e_shahrivar",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "شهرک ولیعصر",
+  "parts": [
+   {
+    "slug": "region18-shahrak_vali_asr",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "شهرک طالقانی",
+  "parts": [
+   {
+    "slug": "region18-shahrak_taleghani",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "خلیج فارس",
+  "parts": [
+   {
+    "slug": "khlyg_fars",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "شهرک امام خمینی",
+  "parts": [
+   {
+    "slug": "region18-shahrak_emamkhomeyni",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "شادآباد",
+  "parts": [
+   {
+    "slug": "region18-shadabad",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "شهرک مسلمین",
+  "parts": [
+   {
+    "slug": "region18-shaharak_moslemin",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "شهید رجایی",
+  "parts": [
+   {
+    "slug": "region18-shahid_rajaei",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "ابراهیم‌آباد",
+  "parts": [
+   {
+    "slug": "abrahymabad",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "یافت‌آباد",
+  "parts": [
+   {
+    "slug": "yaftabad",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "سعیدآباد",
+  "parts": [
+   {
+    "slug": "region18-saeidabad",
+    "region": 18
+   }
+  ]
+ },
+ {
+  "name": "بهمن یار",
+  "parts": [
+   {
+    "slug": "region19-bahmanyar",
+    "region": 19
+   }
+  ]
+ },
+ {
+  "name": "خانی‌آباد نو",
+  "parts": [
+   {
+    "slug": "khanyabad_no",
+    "region": 19
+   }
+  ]
+ },
+ {
+  "name": "شهرک شریعتی",
+  "parts": [
+   {
+    "slug": "region19-shaharak_shariyati",
+    "region": 19
+   }
+  ]
+ },
+ {
+  "name": "عبدل‌آباد",
+  "parts": [
+   {
+    "slug": "aabdlabad",
+    "region": 19
+   }
+  ]
+ },
+ {
+  "name": "اسفندیاری",
+  "parts": [
+   {
+    "slug": "region19-esfandyari",
+    "region": 19
+   }
+  ]
+ },
+ {
+  "name": "دولتخواه",
+  "parts": [
+   {
+    "slug": "region19-dolatkhah",
+    "region": 19
+   }
+  ]
+ },
+ {
+  "name": "شهرک شریفی",
+  "parts": [
+   {
+    "slug": "shhrk_shryfy",
+    "region": 19
+   }
+  ]
+ },
+ {
+  "name": "نعمت‌آباد",
+  "parts": [
+   {
+    "slug": "naamtabad",
+    "region": 19
+   }
+  ]
+ },
+ {
+  "name": "شهرک ابوذر",
+  "parts": [
+   {
+    "slug": "shhrk_abothr",
+    "region": 19
+   }
+  ]
+ },
+ {
+  "name": "دیلمان",
+  "parts": [
+   {
+    "slug": "region20-deylaman",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "فیروزآبادی",
+  "parts": [
+   {
+    "slug": "region20-firuzabadi",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "سرتخت",
+  "parts": [
+   {
+    "slug": "region20-sartakht",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "حمزه‌آباد",
+  "parts": [
+   {
+    "slug": "hmzhabad",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "دولت‌آباد",
+  "parts": [
+   {
+    "slug": "doltabad",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "منصوریه",
+  "parts": [
+   {
+    "slug": "mnsoryh_pl_syman",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "پل سیمان",
+  "parts": [
+   {
+    "slug": "mnsoryh_pl_syman",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "شهید آوینی",
+  "parts": [
+   {
+    "slug": "shhyd_aoyny",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "شهادت",
+  "parts": [
+   {
+    "slug": "region20-shahadat",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "صفائیه",
+  "parts": [
+   {
+    "slug": "sfayyh_chshmh_aaly",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "چشمه علی",
+  "parts": [
+   {
+    "slug": "sfayyh_chshmh_aaly",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "ابن بابویه",
+  "parts": [
+   {
+    "slug": "region20-ebnbabvey",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "ظهیرآباد",
+  "parts": [
+   {
+    "slug": "region20-zahirabad",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "جوانمرد قصاب",
+  "parts": [
+   {
+    "slug": "region20-javanmard_e_ghassab",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "سیزده آبان",
+  "parts": [
+   {
+    "slug": "region20-13_aban",
+    "region": 20
+   }
+  ]
+ },
+ {
+  "name": "شهرک پاسداران",
+  "parts": [
+   {
+    "slug": "region21-shahrak_pasdaran",
+    "region": 21
+   }
+  ]
+ },
+ {
+  "name": "شهرک غزالی",
+  "parts": [
+   {
+    "slug": "region21-shahrak_qazali",
+    "region": 21
+   }
+  ]
+ },
+ {
+  "name": "شهرک آزادی",
+  "parts": [
+   {
+    "slug": "region21-shahrak_azadi",
+    "region": 21
+   }
+  ]
+ },
+ {
+  "name": "شهرک دریا",
+  "parts": [
+   {
+    "slug": "region21-shahrak_darya",
+    "region": 21
+   }
+  ]
+ },
+ {
+  "name": "شهرک دانشگاه تهران",
+  "parts": [
+   {
+    "slug": "region5-shahrak_daneshgah_tehran",
+    "region": 21
+   }
+  ]
+ },
+ {
+  "name": "شهرک استقلال",
+  "parts": [
+   {
+    "slug": "region21-shaharak_esteghlal",
+    "region": 21
+   }
+  ]
+ },
+ {
+  "name": "تهران‌سر",
+  "parts": [
+   {
+    "slug": "thransr",
+    "region": 21
+   }
+  ]
+ },
+ {
+  "name": "وردآورد",
+  "parts": [
+   {
+    "slug": "region21-vardavard",
+    "region": 21
+   }
+  ]
+ },
+ {
+  "name": "چیتگر",
+  "parts": [
+   {
+    "slug": "region22-chitgar",
+    "region": 21
+   }
+  ]
+ },
+ {
+  "name": "شهرک آسمان",
+  "parts": [
+   {
+    "slug": "region21-shahrak_aseman",
+    "region": 21
+   }
+  ]
+ },
+ {
+  "name": "شهرک انصار",
+  "parts": [
+   {
+    "slug": "region21-shahrak_ansar",
+    "region": 21
+   }
+  ]
+ },
+ {
+  "name": "شهرک دانشگاهی",
+  "parts": [
+   {
+    "slug": "shhrk_danshgahy",
+    "region": 21
+   }
+  ]
+ },
+ {
+  "name": "کوهک",
+  "parts": [
+   {
+    "slug": "region22-kuhak",
+    "region": 22
+   }
+  ]
+ },
+ {
+  "name": "شهرک راه‌آهن",
+  "parts": [
+   {
+    "slug": "shhrk_rahahn",
+    "region": 22
+   }
+  ]
+ },
+ {
+  "name": "شهرک صدرا",
+  "parts": [
+   {
+    "slug": "region22-shahrak_sadra",
+    "region": 22
+   }
+  ]
+ },
+ {
+  "name": "زیبادشت",
+  "parts": [
+   {
+    "slug": "region22-zabadasht",
+    "region": 22
+   }
+  ]
+ },
+ {
+  "name": "هوانیروز",
+  "parts": [
+   {
+    "slug": "region22-havaniruz",
+    "region": 22
+   }
+  ]
+ },
+ {
+  "name": "دریاچه شهدای خلیج فارس",
+  "parts": [
+   {
+    "slug": "dryachh_shhday_khlyg_fars",
+    "region": 22
+   }
+  ]
+ },
+ {
+  "name": "دهکده المپیک",
+  "parts": [
+   {
+    "slug": "region22-dehkadeh_olampik",
+    "region": 22
+   }
+  ]
+ },
+ {
+  "name": "آبشار تهران",
+  "parts": [
+   {
+    "slug": "abshar_thran",
+    "region": 22
+   }
+  ]
+ },
+ {
+  "name": "سرو آزاد",
+  "parts": [
+   {
+    "slug": "region22-sarvazad",
+    "region": 22
+   }
+  ]
+ },
+ {
+  "name": "شریف",
+  "parts": [
+   {
+    "slug": "region22-sharif",
+    "region": 22
+   }
+  ]
+ },
+ {
+  "name": "شهرک شهید باقری",
+  "parts": [
+   {
+    "slug": "region22-shahrak_shahid_bagheri",
+    "region": 22
+   }
+  ]
+ },
+ {
+  "name": "تهرانپارس",
+  "parts": [
+   {
+    "slug": "region4-tehranpars_qarbi",
+    "region": 4
+   },
+   {
+    "slug": "region4-tehranpars_sharqi",
+    "region": 4
+   }
+  ]
+ },
+ {
+  "name": "جنت‌آباد",
+  "parts": [
+   {
+    "slug": "gntabad_mrkzy",
+    "region": 5
+   },
+   {
+    "slug": "gntabad_gnoby",
+    "region": 5
+   },
+   {
+    "slug": "gntabad_shmaly",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "شهران",
+  "parts": [
+   {
+    "slug": "region5-shahran_jonubi",
+    "region": 5
+   },
+   {
+    "slug": "region5-shahran_shomali",
+    "region": 5
+   }
+  ]
+ },
+ {
+  "name": "شارق",
+  "parts": [
+   {
+    "slug": "shark_shrky",
+    "region": 7
+   }
+  ]
+ },
+ {
+  "name": "مهرآباد",
+  "parts": [
+   {
+    "slug": "region9-mehrabad_jonubi",
+    "region": 9
+   }
+  ]
+ },
+ {
+  "name": "آریاشهر",
+  "parts": [
+   {
+    "slug": "sadeqiyeh",
+    "region": 2
+   }
+  ]
+ },
+ {
+  "name": "انقلاب",
+  "parts": [
+   {
+    "slug": "region6-maydan_enghelab",
+    "region": 11
+   }
+  ]
+ }
+]

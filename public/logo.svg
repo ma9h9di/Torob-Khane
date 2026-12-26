@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="ترب خانه">
+  <defs><clipPath id="body"><path d="M23 58L60 27L97 58V76C97 93 80 101 68 106Q62.500 109 60 118.500Q57.500 109 52 106C40 101 23 93 23 76Z"/></clipPath></defs>
+  <g fill="#2f9e5b"><path d="M59 31C45 29 34 19 35 5C50 6 60 16 59 31Z"/><path d="M61 31C60 16 70 6 85 5C86 19 75 29 61 31Z"/></g>
+  <path d="M60 31C52 21 52 10 60 1C68 10 68 21 60 31Z" fill="#43b970"/>
+  <g clip-path="url(#body)"><path d="M0 0H120V120H0Z" fill="#d73948"/><path d="M20 94Q60 104 100 94V120H20Z" fill="#fbe3e6"/></g>
+  <path d="M14 65L60 27L106 65" fill="none" stroke="#a92535" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M49 91V69a11 11 0 0 1 22 0V91Z" fill="#fff"/><circle cx="66" cy="79" r="2.200" fill="#d73948"/>
+</svg>

@@ -1,0 +1,25 @@
+services:
+  app:
+    build:
+      context: .
+      args:
+        REGISTRY: ${REGISTRY:-docker.io}
+    restart: unless-stopped
+    environment:
+      PASSWORD: ${PASSWORD:?Set PASSWORD in the .env file}
+      SOURCES: ${SOURCES:-kilid,divar}
+      PROXY: "1"
+    # No "ports": only Caddy can reach the app.
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+  web:
+    image: ${REGISTRY:-docker.io}/library/caddy:2-alpine
+    restart: unless-stopped
+    depends_on: [app]
+    command: caddy reverse-proxy --from ${DOMAIN:?Set DOMAIN in the .env file} --to app:4173
+    ports: ["80:80", "443:443"]
+    volumes: ["caddy:/data"]
+volumes:
+  caddy:
