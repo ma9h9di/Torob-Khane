@@ -36,7 +36,11 @@ def _filtered_url(query, limits):
 
 def divar_url(query):
     """A link that opens the same search on Divar in the visitor's own browser."""
-    limits = {"price": query["maxPrice"]} if query["deal"] == "buy" else {"credit": query["maxDeposit"], "rent": query["maxRent"]}
+    if query["deal"] == "buy":
+        return _filtered_url(query, {"price": query["maxPrice"]})
+    # A side we only assumed to be zero is left open: Divar cannot convert, so a zero there would hide everything.
+    given = {name: None if query["assumedZero"] == name else query[name] for name in ("maxDeposit", "maxRent")}
+    limits = {"credit": given["maxDeposit"], "rent": given["maxRent"]}
     return _filtered_url(query, limits)
 
 

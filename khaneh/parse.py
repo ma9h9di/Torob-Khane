@@ -68,7 +68,7 @@ def parse_query(text, hoods=(), deal="rent", force=False):
             deal = "rent"
     t = re.sub(B + BUY + E, " | ", t)
     out = {"deal": deal, "region": None, "hood": None, "rooms": None, "roomsOrMore": False, "maxPrice": None,
-           "minArea": None, "maxArea": None, "maxDeposit": None, "maxRent": None, "elevator": False,
+           "minArea": None, "maxArea": None, "maxDeposit": None, "maxRent": None, "assumedZero": None, "elevator": False,
            "parking": False, "storage": False, "newBuild": False, "unclear": []}
 
     def take(pattern, use):
@@ -155,4 +155,9 @@ def parse_query(text, hoods=(), deal="rent", force=False):
     for i in numbers:
         if all(i != picked for picked, _ in picks):
             unclear(tokens[i])
+    # Only one of the two given: the other counts as zero, so the pair still makes one monthly budget.
+    if out["maxDeposit"] is not None and out["maxRent"] is None:
+        out["maxRent"], out["assumedZero"] = 0, "maxRent"
+    elif out["maxRent"] and out["maxDeposit"] is None:  # "رهن کامل" alone is a rent of zero, not a budget
+        out["maxDeposit"], out["assumedZero"] = 0, "maxDeposit"
     return out

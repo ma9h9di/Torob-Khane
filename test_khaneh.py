@@ -24,7 +24,7 @@ QUERIES = [
      {"minArea": 60, "maxArea": 84, "hood": SAADAT, "maxDeposit": 1.5e9, "maxRent": 3e7, "elevator": True}),
     ("رهن و اجاره سلسبیل بالای ۶۰ متر پارکینگ", {"hood": SALSABIL, "minArea": 60, "maxArea": None, "parking": True, "maxDeposit": None}),
     ("رهن کامل یک میلیارد منطقه ۵", {"region": 5, "maxDeposit": 1e9, "maxRent": 0}),
-    ("خونه با یک میلیارد رهن", {"maxDeposit": 1e9, "maxRent": None}),
+    ("خونه با یک میلیارد رهن", {"maxDeposit": 1e9, "maxRent": 0, "assumedZero": "maxRent"}),
     ("سعادتآباد دو خواب", {"hood": SAADAT, "rooms": 2, "unclear": []}),
     ("اجاره خونه فلان‌آباد دو خواب بالای ۸۰ متر", {"hood": None, "rooms": 2, "minArea": 80, "unclear": ["فلان", "اباد"]}),
     ("منطقه ۱۰ تا ۳۰ میلیون", {"region": 10, "unclear": ["30 میلیون"]}),
@@ -139,6 +139,15 @@ class RankTests(unittest.TestCase):
         cards = rank([home(id="a", areaM2=50), home(id="b", areaM2=55, priceToman=1e9, rentToman=5e6), home(id="c", areaM2=65, rentToman=5e7)],
                      [], {"maxDeposit": 5e8, "maxRent": 2e7}, 0.03)["cards"]
         self.assertEqual([(c["id"], c["fit"]) for c in cards], [("a", "ok"), ("b", "convert")])
+        # With only a deposit or only a rent in the text, the other one counts as zero.
+        homes = [home(id="a", areaM2=50, priceToman=1e9, rentToman=0), home(id="b", areaM2=55, priceToman=5e8, rentToman=1.4e7),
+                 home(id="c", areaM2=65, priceToman=1e9, rentToman=2e7)]
+        for text, fits in (("رهن ۱ میلیارد", [("b", "convert"), ("a", "ok")]), ("اجاره ۳۰", [("b", "convert"), ("a", "convert")])):
+            result = rank(homes, [], parse_query(text), 0.03)
+            self.assertEqual(result["budget"], 3e7)
+            self.assertCountEqual([(c["id"], c["fit"]) for c in result["cards"]], fits)
+            self.assertNotIn("=-0", divar_url(parse_query(text)))
+        self.assertEqual([parse_query("رهن کامل منطقه ۱۰")[k] for k in ("maxDeposit", "maxRent", "assumedZero")], [None, 0, None])
 
     def test_doubtful_homes_rank_below_clean_ones(self):
         cards = rank([home(id="bad", title="۱۱۰ متر", rentToman=1e7), home(id="good", areaM2=70)], [], NO_LIMIT, 0.03)["cards"]

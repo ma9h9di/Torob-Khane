@@ -137,8 +137,8 @@ function chips(q) {
   if (q.minArea && q.maxArea) c.push(`${fa(q.minArea)} تا ${fa(q.maxArea)} متر`);
   else if (q.minArea) c.push(`${fa(q.minArea)} متر به بالا`); else if (q.maxArea) c.push(`تا ${fa(q.maxArea)} متر`);
   if (q.maxPrice !== null) c.push(`قیمت تا ${money(q.maxPrice)}`);
-  if (q.maxDeposit !== null) c.push(`رهن تا ${money(q.maxDeposit)}`);
-  if (q.maxRent !== null) c.push(q.maxRent ? `اجاره تا ${money(q.maxRent)}` : "رهن کامل");
+  if (q.maxDeposit !== null) c.push(q.assumedZero === "maxDeposit" ? "رهن صفر" : `رهن تا ${money(q.maxDeposit)}`);
+  if (q.maxRent !== null) c.push(q.assumedZero === "maxRent" ? "اجاره صفر" : q.maxRent ? `اجاره تا ${money(q.maxRent)}` : "رهن کامل");
   for (const [k, t] of [["elevator", "آسانسور"], ["parking", "پارکینگ"], ["storage", "انباری"], ["newBuild", "نوساز"]]) if (q[k]) c.push(t);
   return c.map((t) => `<span class="chip">${esc(t)}</span>`).join("") + q.unclear.map((t) => `<span class="chip unclear">نفهمیدم: ${faText(t)}</span>`).join("");
 }
